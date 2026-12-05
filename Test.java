@@ -1,16 +1,16 @@
-package oop;
+package constractor;
+
 public class Test {
     public static void main(String[] args) {
-        Teacher teacher1 = new Teacher();
-        teacher1.SetInfo("Al Amin", "Male", "014043454");
+        
+        Teacher teacher1 = new Teacher("Al Amin", "Male", "019738786");
+
         teacher1.Displayinfo();
 
 
-        Teacher teacher2 = new Teacher();
-        teacher2.SetInfo("Allena", "Female", "0187368787");
+        Teacher teacher2 = new Teacher("Allena", "Female", "008978786");
+
         teacher2.Displayinfo();
 
-
-        
     }
 }
